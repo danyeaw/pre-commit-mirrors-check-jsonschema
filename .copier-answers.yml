@@ -1,0 +1,8 @@
+# This file is managed by Copier; DO NOT EDIT OR REMOVE.
+_commit: v0.2.0-5-g4f7a53f
+_src_path: .
+conda_package: check-jsonschema
+description: This hook runs check-jsonschema.
+entry: check-jsonschema
+tool: check-jsonschema
+url: https://github.com/python-jsonschema/check-jsonschema

@@ -1,0 +1,9 @@
+exclude: ^\.copier-answers\.yml$
+repos:
+  - repo: https://github.com/conda-incubator/pre-commit-mirrors-pre-commit-hooks
+    rev: 06a9a3c7e5ce4d2d0901e0abef3fcb38bd577f71  # frozen: 6.0.0
+    hooks:
+      - id: trailing-whitespace-conda
+      - id: end-of-file-fixer-conda
+      - id: check-merge-conflict-conda
+        args: ["--assume-in-merge"]
